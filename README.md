@@ -1,0 +1,2 @@
+# naturaleza-diminuta
+Proyecto escolar
